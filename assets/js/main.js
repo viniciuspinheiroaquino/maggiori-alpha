@@ -60,7 +60,7 @@
       if (msg) parts.push(`Mensagem: ${msg}`);
 
       const text = encodeURIComponent(`Olá Marcos! Vim pelo site da Maggiori Alpha.%0A%0A${parts.join('%0A')}`);
-      const url = `https://wa.me/5511978453956?text=${text}`;
+      const url = `https://wa.me/5511956782764?text=${text}`;
       window.open(url, '_blank', 'noopener');
     });
   }
